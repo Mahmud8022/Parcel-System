@@ -1,0 +1,35 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+  width: 100%;
+
+  background: #f8f9fb;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.row div {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+
+  padding: 6px 4px;
+  border-radius: 6px;
+
+  font-size: clamp(10px, 2.5vw, 14px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  background: rgb(73, 179, 7);
+  color: white;
+  border: 1px solid #fcfcfc;
+}
+
+/* hover effect (optional) */
+.row div:hover {
+  background: #093c9a;
+  border-color: #3ac009;
+}
